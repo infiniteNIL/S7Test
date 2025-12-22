@@ -7,13 +7,26 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		DCA6A26F2EEF73F000C0F279 /* ChibiTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChibiTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCA6A26F2EEF73F000C0F279 /* S7Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = S7Test.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DCA6A4D72EF9FB0900C0F279 /* Exceptions for "S7Test" folder in "S7Test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			additionalCompilerFlagsByRelativePath = {
+				s7/s7.c = "-Wno-shorten-64-to-32 -Wno-conversion -Wno-shorten-64-to-32 -Wno-unreachable-code -Wno-conversion -Wno-comma -Wno-conditional-uninitialized";
+			};
+			target = DCA6A26E2EEF73F000C0F279 /* S7Test */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		DCA6A2712EEF73F000C0F279 /* ChibiTest */ = {
+		DCA6A2712EEF73F000C0F279 /* S7Test */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ChibiTest;
+			exceptions = (
+				DCA6A4D72EF9FB0900C0F279 /* Exceptions for "S7Test" folder in "S7Test" target */,
+			);
+			path = S7Test;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +45,7 @@
 		DCA6A2662EEF73F000C0F279 = {
 			isa = PBXGroup;
 			children = (
-				DCA6A2712EEF73F000C0F279 /* ChibiTest */,
+				DCA6A2712EEF73F000C0F279 /* S7Test */,
 				DCA6A2702EEF73F000C0F279 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +53,7 @@
 		DCA6A2702EEF73F000C0F279 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				DCA6A26F2EEF73F000C0F279 /* ChibiTest.app */,
+				DCA6A26F2EEF73F000C0F279 /* S7Test.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		DCA6A26E2EEF73F000C0F279 /* ChibiTest */ = {
+		DCA6A26E2EEF73F000C0F279 /* S7Test */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = DCA6A27A2EEF73F100C0F279 /* Build configuration list for PBXNativeTarget "ChibiTest" */;
+			buildConfigurationList = DCA6A27A2EEF73F100C0F279 /* Build configuration list for PBXNativeTarget "S7Test" */;
 			buildPhases = (
 				DCA6A26B2EEF73F000C0F279 /* Sources */,
 				DCA6A26C2EEF73F000C0F279 /* Frameworks */,
@@ -61,13 +74,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				DCA6A2712EEF73F000C0F279 /* ChibiTest */,
+				DCA6A2712EEF73F000C0F279 /* S7Test */,
 			);
-			name = ChibiTest;
+			name = S7Test;
 			packageProductDependencies = (
 			);
 			productName = ChibiTest;
-			productReference = DCA6A26F2EEF73F000C0F279 /* ChibiTest.app */;
+			productReference = DCA6A26F2EEF73F000C0F279 /* S7Test.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = DCA6A26A2EEF73F000C0F279 /* Build configuration list for PBXProject "ChibiTest" */;
+			buildConfigurationList = DCA6A26A2EEF73F000C0F279 /* Build configuration list for PBXProject "S7Test" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				DCA6A26E2EEF73F000C0F279 /* ChibiTest */,
+				DCA6A26E2EEF73F000C0F279 /* S7Test */,
 			);
 		};
 /* End PBXProject section */
@@ -256,6 +269,7 @@
 				DEVELOPMENT_TEAM = C4YH785EG3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/ChibiTest/include/**";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -272,6 +286,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "S7Test/S7Test-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -288,6 +303,7 @@
 				DEVELOPMENT_TEAM = C4YH785EG3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/ChibiTest/include/**";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -304,6 +320,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "S7Test/S7Test-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -313,7 +330,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		DCA6A26A2EEF73F000C0F279 /* Build configuration list for PBXProject "ChibiTest" */ = {
+		DCA6A26A2EEF73F000C0F279 /* Build configuration list for PBXProject "S7Test" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DCA6A2782EEF73F100C0F279 /* Debug */,
@@ -322,7 +339,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		DCA6A27A2EEF73F100C0F279 /* Build configuration list for PBXNativeTarget "ChibiTest" */ = {
+		DCA6A27A2EEF73F100C0F279 /* Build configuration list for PBXNativeTarget "S7Test" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DCA6A27B2EEF73F100C0F279 /* Debug */,
